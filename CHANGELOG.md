@@ -1,3 +1,8 @@
+## Unreleased
+
+- CI now also runs the test on Node 24 and 26 (both LTS releases).
+  `engines.node` (`>=18`) is unchanged.
+
 ## 0.1.8
 
 - `dsh-plugin-toolkit` → `^0.23.0`, tracking the current published toolkit.
