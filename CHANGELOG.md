@@ -1,7 +1,8 @@
 ## Unreleased
 
-- CI now also runs the test on Node 24 and 26 (both LTS releases).
-  `engines.node` (`>=18`) is unchanged.
+- `engines.node` is now `>=22`. Node 18 and 20 (both past end of life) are
+  dropped from the CI matrix, which now covers Node 22, 24 and 26. The range
+  is for the test only; the shipped `client.js` and `index.js` are unchanged.
 
 ## 0.1.8
 

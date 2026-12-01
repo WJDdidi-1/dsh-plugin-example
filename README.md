@@ -117,7 +117,7 @@ variables. The dependencies are dev-only, for the test and the example.
 | | |
 | --- | --- |
 | Harness | `>=0.2.0` (the version that ships `sidebarRightTabs`) |
-| Node | `>=18`, for the test only |
+| Node | `>=22`, for the test only |
 | Permissions | none: no network, no key, no telemetry |
 
 ## License
